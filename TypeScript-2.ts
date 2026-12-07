@@ -1,5 +1,6 @@
 //tsc
-//node TypeScript-1.ts
+//node TypeScript-2.ts
+// NOTE: CODE HAS AN INPUT (READLINE) SECTION AND CANNOT RUN WITHOUT SAID INPUT (Wants a folder path)
 
 // Example code to see if the TypeScript compiler is working
 // let a: number = 10;
@@ -84,8 +85,18 @@ endTime = performance.now();
 console.log(`ASYNC file sum. Total size: ${bytesSum} bytes. This took ${endTime - startTime} ms.\n`);
 
 // Problem 3
-// Run these functions on a small directory (say 10 files) and report the time. Then run them on a large directory 
-// (say 1000 files) and report the time. 
+// Run these functions on a small directory (say 10 files) and report the time. Then run them on a large directory (say 1000 files) and report the time. 
+
+/*
+Benchmark Results:
+10 files:
+  file_sizes_sync:  0.60 ms
+  file_sizes_async: 1.48 ms
+
+1000 files:
+  file_sizes_sync:  12.88 ms
+  file_sizes_async: 35.77 ms
+*/
 
 // Evaluating your homework solution should generate the following function signatures and your timing results should be in a block comment with the text "Benchmark Results:
 // function file_sizes_sync(path: string): number
